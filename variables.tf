@@ -7,6 +7,6 @@ variable "aliases" {
 }
 variable "redirect_to" {}
 variable "log_retention" {
-  type = number
-    default = 30
+  type    = number
+  default = 30
 }
